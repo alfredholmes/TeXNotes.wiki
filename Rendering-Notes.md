@@ -4,7 +4,7 @@ To render a note, simply compile the `.tex`. The relative paths in the imports o
 
 `pdflatex ../notes/slipbox/note_name.tex`
 
-from the directory `/pdf`, for example, will render the note. If a note references another note the to get working hyperlinks, you will need to first render the note that is referenced. This may mean that you have to render some notes more than once to get all the links to work. This is similar to needing to run `pdflatex` twice to get the correct references in a normal `.tex` document.
+from the directory `/pdf`, for example, will render the note. If a note references another note then to get working hyperlinks, you will need to first render the note that is referenced. This may mean that you have to render some notes more than once to get all the links to work. This is similar to needing to run `pdflatex` twice to get the correct references in a normal `.tex` document.
 
 The `manage.py` command contains the commands `renderallpdf` and `renderallhtml` which will render all the note files. If you have a lot of notes then this could take some time. These scripts render each note and then render them all again to get working hyperlinks.
 
