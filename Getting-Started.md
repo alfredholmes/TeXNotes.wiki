@@ -50,7 +50,7 @@ The `notes` file is where individual notes get stored. If you run the command
 
 `python manage.py newnote index`
 
-to create an index note in the slipbox, this will create the folder `/notes/slipbox` and create the file '/notes/slipbox/index.tex' which will just be a copy of `/template/note.tex`. It will also create the file `notes/documents.tex` which will contain the line
+to create an index note in the slipbox, this will create the folder `/notes/slipbox` and create the file `/notes/slipbox/index.tex` which will just be a copy of `/template/note.tex`. It will also create the file `notes/documents.tex` which will contain the line
 ```latex
 \externaldocument[Index-]{index}
 ``` 
