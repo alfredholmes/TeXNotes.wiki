@@ -12,7 +12,7 @@ This is an example.
 \end{thm}
 ```
 
-Then the command `\ref{prefix-theorem:example theorem}` would reference the theorem as if it were in the same document. If this is then combined with `hyperref` and `cleverref` then these references become hyperlinks `\cref` could be used instead of `\ref` for automatic descriptions in the rendered documents. The path of the file `to_be_referenced` should be relative to where the note is being built, and it needs to be the path to the `.aux` file produced when `pdflatex` is run for example. At the moment, we recommend storing all note files in the `/notes/slipbox` folder (not in sub directories) so that there are no issues with building these files.
+Then the command `\ref{prefix-theorem:example theorem}` would reference the theorem as if it were in the same document. If this is then combined with `hyperref` and `cleveref` then these references become hyperlinks and `\cref` could be used instead of `\ref` for automatic descriptions. The path of the file `to_be_referenced` should be relative to where the file is being built, and it needs to be the path to the `.aux` file produced when the file to be referenced is rendered. At the moment, we recommend storing all note files in the `/notes/slipbox` folder (not in sub directories) so that there are no issues with building these files.
 
 When the `newnote` command is run, the correct `\externaldocument` command is added to the file `/notes/documents.tex` which then allows any note to reference that note. By default, the prefix added to the `\externaldocument` is a capitalized version of the note name. So for example, if
 
@@ -22,9 +22,17 @@ is run, then the line
 
 `\externaldocument[NewNoteExample-]{new_note_eample}`
 
-will be added to `documents.tex`
+will be added to `documents.tex`. To specify the prefix, the command
 
-Labels in other notes could then be referenced using `\ref{NewNoteExample-theorem:theorem name}` for example.
+`python newnote new_note_example SomethingElse`
+
+would add
+
+`\externaldocument[SomethingElse-]{new_note_example}`
+
+to `/notes/documents.tex`.
+
+The `\label{theorem:theorem name}` in new_note_example could then be referenced using `\ref{NewNoteExample-theorem:theorem name}` from another note.
 
 ### Custom referencing commands
 
