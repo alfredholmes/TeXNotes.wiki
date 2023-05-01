@@ -41,7 +41,7 @@ The default preamble, '/template/preamble.tex' contains the custom referencing c
 
 `\excref[label]{NotePrefix}`
 
-`\exhyperref[label]{NotePrefix}}{hyperlink text}`
+`\exhyperref[label]{NotePrefix}{hyperlink text}`
 
 the label argument is optional, so for example `\excref{NotePrefix}` will just reference the top of the document with the corresponding prefix in the `\externaldocument` decoration. So, in the example above, if the file `new_note_example.tex` contained
 
