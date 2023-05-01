@@ -119,4 +119,4 @@ and the result should be
 
 Alternatively you could run
 
-`python manage.py renderallpdf` or `python manage.py renderall html` to render the notes either as `pdf` or `html` files. 
+`python manage.py renderallpdf` or `python manage.py renderallhtml` to render the notes either as `pdf` or `html` files. 
