@@ -4,7 +4,7 @@ The `LaTeX` packages used to setup the note referencing are `xr-hyper`, `hyperre
 
 `\externaldocument[prefix-]{to_be_referenced}`
 
-in the preamble of a latex document allows labels from the file `texfile_name` to be accessed in the current file. For example, if the file `to_be_referenced.tex` contained
+in the preamble of a latex document allows labels from the file `to_be_referenced` to be accessed in the current file. For example, if the file `to_be_referenced.tex` contained
 
 ```latex
 \begin{thm} \label{theorem:example theorem}
