@@ -50,15 +50,15 @@ the label argument is optional, so for example `\excref{NotePrefix}` will just r
 This is an example.
 \end{thm}
 ``` 
-Then in another note, you could reference the theorem with
+Then in another note, you could reference the theorem with cleverref using
 
 `\excref[theorem:example theorem]{NewNoteExample}`,
 
-put a hyperlink to the theorem with
+or put a hyperlink to the theorem with
 
-`\exhyperref[theorem:example theorem]{NewNoteExample}{Click here to go to the theorem}`
+`\exhyperref[theorem:example theorem]{NewNoteExample}{Click here to go to the theorem}`.
 
-or put a hyperlink to the theorem. Running `\excref` adds the note prefix to the `\cref` output and if no label is provided just prints a hyperlink with link text `\texttt{NotePrefix}` to the note. It is perhaps illustrative to see an example.
+ Running `\excref` adds the note prefix to the `\cref` output and if no label is provided just prints a hyperlink with link text `\texttt{NotePrefix}` to the note. It is perhaps illustrative to see an example.
 
 ## Referencing Example
 
