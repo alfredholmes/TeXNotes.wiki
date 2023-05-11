@@ -16,7 +16,7 @@ Then the command `\ref{prefix-theorem:example theorem}` would reference the theo
 
 When the `newnote` command is run, the correct `\externaldocument` command is added to the file `/notes/documents.tex` which then allows any note to reference that note. By default, the prefix added to the `\externaldocument` is a capitalized version of the note name. So for example, if
 
-`python newnote new_note_example`
+`python manage.py newnote new_note_example`
 
 is run, then the line
 
@@ -24,7 +24,7 @@ is run, then the line
 
 will be added to `documents.tex`. To specify the prefix, the command
 
-`python newnote new_note_example SomethingElse`
+`python manage.py newnote new_note_example SomethingElse`
 
 would add
 
