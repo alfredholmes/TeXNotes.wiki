@@ -4,5 +4,5 @@ See [[Getting Started]] for installation instructions, [[Referencing Files]] for
 
 See [[Network View]] for information on visualizing your notes.
 
-For details about producing exports of multiple notes, see [[Export notes as Latex Document]].
+For details about producing exports of multiple notes to produce a quick draft of a paper, see [[Export notes as Latex Document]].
 
