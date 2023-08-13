@@ -6,7 +6,7 @@ The recommended way to compile notes is by using the command
 python manage.py render note_name format
 ```
 
-`format` is optional and can should either be `html` or `pdf`. `note_name` is the file name of the note that you want to render. By default this will produce a `pdf` file `/pdf/note_name.pdf`. This command adds in a section at the bottom of the note that lists all the notes that reference this note. If you have two notes, A and B, and note A references note B then to get working links you will need to compile B before A. If B also references A then compile A then B and then compile A again. The plan for the future is to get `render to automatically handle this.`
+`format` is optional and can should either be `html` or `pdf`. `note_name` is the file name of the note that you want to render. By default this will produce a `pdf` file `/pdf/note_name.pdf`. This command adds in a section at the bottom of the note that lists all the notes that reference this note. If you have two notes, A and B, and note A references note B then to get working links you will need to compile B before A. If B also references A then compile A then B and then compile A again. The plan for the future is to get `render` to automatically handle this.
 
 
 ## Render all
