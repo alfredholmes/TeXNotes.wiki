@@ -14,10 +14,11 @@ To render the bibliography you can either run
 biber note_name
 ```
 
-from the **output** directory (either `/pdf` or `/html`), where `note_name` (with no extension) is the filename of the note you want to add the bibliography to, after you have rendered the note, and then rerender the noteg =  rr 
+from the **output** directory (either `/pdf` or `/html`), where `note_name` (with no extension) is the filename of the note you want to add the bibliography to, after you have [compiled the note](https://github.com/alfredholmes/LaTeX-Zettel/wiki/Compiling-Notes), and then recompile the note.
 
+The `manage.py` script includes the command
 
-or running
-
-`biber`
-
+```
+python manage.py biber note_name format
+```
+where format is optional (either `html` or `pdf`) and by default `pdf`. This is slightly more convenient than the above since you don't have to change directory.
