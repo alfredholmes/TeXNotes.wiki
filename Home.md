@@ -1,6 +1,6 @@
 Welcome to the LaTeX-Zettel wiki!
 
-See [[Getting Started]] for installation instructions, [[Referencing Files]] for information on creating links between notes or [[Rendering Notes]] for information on how to render note files.
+See [[Getting Started]] for installation instructions, [[Referencing Files]] for information on creating links between notes or [[Compiling Notes]] for information on how to render note files.
 
 See [[Network View]] for information on visualizing your notes.
 
