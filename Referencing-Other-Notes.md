@@ -1,7 +1,7 @@
 ## Custom referencing commands
 
 The default preamble, '/template/preamble.tex' contains the custom referencing commands `\exhyperref` and 
-`\excref` which are just wrappers for the `\hyperref` and `\cref` commands. The usage is as follows
+`\excref` which are just wrappers for the `\hyperref` and `\cref` commands. The usage is as follows. Suppose you have created a note and the reference for the note is `NotePrefix` (see [[Creating,-Deleting-and-Renaming-Notes#creating-new-notes]])
 
 `\excref[label]{NotePrefix}`
 
