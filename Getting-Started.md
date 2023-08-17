@@ -5,6 +5,7 @@ To use the LaTeX-Zettel you need to have the following software installed
 1. Python (version 3.x)
 1. python pip for installing required python packages in `requirements.txt`
 1. `pdflatex` for pdf rendering and `make4ht` for `html` rendering. TeXLive, which contains these, is available [here](https://www.tug.org/texlive/).
+1. (Optional) Graphviz for network visualization, on windows this may require the installation of various visual studio SDKs 
 
 ### Clone the repository
 
