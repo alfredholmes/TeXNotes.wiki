@@ -1,40 +1,4 @@
-### How Note References Work
-
-The `LaTeX` packages used to setup the note referencing are `xr-hyper`, `hyperref` and `cleveref`. The package `xr-hyper` sets up referencing between files. The command
-
-`\externaldocument[prefix-]{to_be_referenced}`
-
-in the preamble of a latex document allows labels from the file `to_be_referenced` to be accessed in the current file. For example, if the file `to_be_referenced.tex` contained
-
-```latex
-\begin{thm} \label{theorem:example theorem}
-This is an example.
-\end{thm}
-```
-
-Then the command `\ref{prefix-theorem:example theorem}` would reference the theorem as if it were in the same document. If this is then combined with `hyperref` and `cleveref` then these references become hyperlinks and `\cref` could be used instead of `\ref` for automatic descriptions. The path of the file `to_be_referenced` should be relative to where the file is being built, and it needs to be the path to the `.aux` file produced when the file to be referenced is rendered. At the moment, we recommend storing all note files in the `/notes/slipbox` folder (not in sub directories) so that there are no issues with building these files.
-
-When the `newnote` command is run, the correct `\externaldocument` command is added to the file `/notes/documents.tex` which then allows any note to reference that note. By default, the prefix added to the `\externaldocument` is a capitalized version of the note name. So for example, if
-
-`python manage.py newnote new_note_example`
-
-is run, then the line
-
-`\externaldocument[NewNoteExample-]{new_note_eample}`
-
-will be added to `documents.tex`. To specify the prefix, the command
-
-`python manage.py newnote new_note_example SomethingElse`
-
-would add
-
-`\externaldocument[SomethingElse-]{new_note_example}`
-
-to `/notes/documents.tex`.
-
-The `\label{theorem:theorem name}` in new_note_example could then be referenced using `\ref{NewNoteExample-theorem:theorem name}` from another note.
-
-### Custom referencing commands
+## Custom referencing commands
 
 The default preamble, '/template/preamble.tex' contains the custom referencing commands `\exhyperref` and 
 `\excref` which are just wrappers for the `\hyperref` and `\cref` commands. The usage is as follows
@@ -119,4 +83,40 @@ and the result should be
 
 Alternatively you could run
 
-`python manage.py renderallpdf` or `python manage.py renderallhtml` to render the notes either as `pdf` or `html` files. 
+`python manage.py render_all_pdf` or `python manage.py render_all_html` to render the notes either as `pdf` or `html` files. 
+
+### How Note References Work
+
+The `LaTeX` packages used to setup the note referencing are `xr-hyper`, `hyperref` and `cleveref`. The package `xr-hyper` sets up referencing between files. The command
+
+`\externaldocument[prefix-]{to_be_referenced}`
+
+in the preamble of a latex document allows labels from the file `to_be_referenced` to be accessed in the current file. For example, if the file `to_be_referenced.tex` contained
+
+```latex
+\begin{thm} \label{theorem:example theorem}
+This is an example.
+\end{thm}
+```
+
+Then the command `\ref{prefix-theorem:example theorem}` would reference the theorem as if it were in the same document. If this is then combined with `hyperref` and `cleveref` then these references become hyperlinks and `\cref` could be used instead of `\ref` for automatic descriptions. The path of the file `to_be_referenced` should be relative to where the file is being built, and it needs to be the path to the `.aux` file produced when the file to be referenced is rendered. At the moment, we recommend storing all note files in the `/notes/slipbox` folder (not in sub directories) so that there are no issues with building these files.
+
+When the `newnote` command is run, the correct `\externaldocument` command is added to the file `/notes/documents.tex` which then allows any note to reference that note. By default, the prefix added to the `\externaldocument` is a capitalized version of the note name. So for example, if
+
+`python manage.py newnote new_note_example`
+
+is run, then the line
+
+`\externaldocument[NewNoteExample-]{new_note_eample}`
+
+will be added to `documents.tex`. To specify the prefix, the command
+
+`python manage.py newnote new_note_example SomethingElse`
+
+would add
+
+`\externaldocument[SomethingElse-]{new_note_example}`
+
+to `/notes/documents.tex`.
+
+The `\label{theorem:theorem name}` in new_note_example could then be referenced using `\ref{NewNoteExample-theorem:theorem name}` from another note.
