@@ -55,4 +55,4 @@ to create an index note in the slipbox, this will create the folder `/notes/slip
 ```latex
 \externaldocument[Index-]{index}
 ``` 
-This document gets included in the notes. The file `/template/preamble.tex`, which gets imported in the note files then imports this file and so the `xr-hyper` package can then setup referencing between notes. See [[Referencing Files]] for more detail on how to make links between notes.
+This document gets included in the notes. The file `/template/preamble.tex`, which gets imported in the note files then imports this file and so the `xr-hyper` package can then setup referencing between notes. See [[Referencing Other Notes]] for more detail on how to make links between notes.
