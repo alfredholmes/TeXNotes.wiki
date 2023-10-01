@@ -40,6 +40,8 @@ notes/
 template/
     - note.tex
     - preamble.tex
+resources/
+    - image.png
 ```
 
 The `LatexZettel` folder defines a python package which is used by `manage.py` to interact with the slipbox notes. 
