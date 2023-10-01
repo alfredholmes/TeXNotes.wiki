@@ -36,7 +36,6 @@ config/
 projects/
     - my_project/
          - my_project.tex
-
 notes/
 template/
     - note.tex
@@ -47,7 +46,7 @@ The `LatexZettel` folder defines a python package which is used by `manage.py` t
 
 The folder `config` is for custom `LaTeX` configuration files. At the moment there is only a config for `make4ht` that defines a fix for using the `\label` command at the top of a document so that the whole document can be referenced, rather than a specific theorem.
 
-The folder `projects` contains projects. To create a project run `python manage.py newproject project_name`. This will copy the template `template/project.tex` to `projects/project_name/project_name.tex`. With the `\transclude` command you can then compile a collection of notes into one document.
+The folder `projects` contains projects, which are intended to be longer files which combine a collection of notes. To create a project run `python manage.py newproject project_name`. This will copy the template `template/project.tex` to `projects/project_name/project_name.tex`. With the `\transclude` command you can then compile a collection of notes into one document.
 
 The `notes` file is where individual notes get stored. If you run the command
 
