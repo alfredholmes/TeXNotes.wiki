@@ -14,9 +14,9 @@ python manage.py newnote key_ideas_in_linear_algebra
 
 This will create the file `/notes/slipbox/key_ideas_in_linear_algebra`, and the tag for [referencing this note](https://github.com/alfredholmes/LaTeX-Zettel/wiki/Referencing-Other-Notes) will be `KeyIdeasInLinearAlgebra`. If you want to specify the reference then you can pass the reference as a second argument. For example
 
-'''
+```
 python manage.py newnote key_ideas_in_linear_algebra KeyIdeasInLA
-'''
+```
 would set the reference to `KeyIdeasInLA` instead. 
 
 ## Deleting Notes
