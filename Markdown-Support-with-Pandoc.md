@@ -1,7 +1,7 @@
 Markdown can be used to write TeXNotes notes. 
 
 ### Creating new markdown notes
-The function `newnote_md` can be used to create a new markdown note. This will create a note 
+The function `manage.py newnote_md note_name` can be used to create a new markdown note. Running this would create a note with filename `new_note.md` in the folder `notes/md`
 
 ### Rendering Markdown Notes as LaTeX
 To render a markdown note, it first needs to be converted to a LaTeX document and then rendered. At the moment this is implemented by preprocessing the links in the markdown file and then using pandoc to convert the document to LaTeX. We use a custom LaTeX template and lua filter to get the conversion working. The conversion can be done by running
